@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "7",
 
   // Services
   services: [
@@ -79,9 +79,13 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Lisa Potts", rating: 5, text: "Visited today, made a special trip to go there whilst on holiday. A beautiful shop full of planty treasures. Well worth a visit. Came home with a hoya ", date: "6 months ago" },
+    { name: "Jaslene Campos", rating: 5, text: "I highly recommend garden geeks!!  When our installers arrived they were professional, and we knew exactly what to …  ", date: "2 years ago" },
+    { name: "Abby Cook", rating: 5, text: "Wonderful shop with an amazing range of plants and decor, loved looking around and will treasure my purchases, just wish I lived nearer so i could have bought more plants! ", date: "3 years ago" },
+    { name: "C R", rating: 5, text: "Lovely little store in Truro for everything for the indoor gardener or gardening related gifts. Indoor gardening kits, house plants and all sorts of gifts, this place is really worth a visit. ", date: "3 years ago" },
+    { name: "brandon noonan", rating: 5, text: "Amazing shop  and a true houseplant jungle and members of the Facebook group houseplants of Plymouth get 10% here ", date: "2 years ago" },
+    { name: "Alan Ash", rating: 5, text: "Great little garden shop staff very helpful and the shop is amazing to look around fully recommended for a visit ", date: "3 years ago" },
+    { name: "karl juxon", rating: 5, text: "Absolutely beautiful shop very nice with great plants 🪴 😀 … ", date: "2 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
