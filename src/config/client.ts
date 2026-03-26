@@ -79,13 +79,12 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Lisa Potts", rating: 5, text: "Visited today, made a special trip to go there whilst on holiday. A beautiful shop full of planty treasures. Well worth a visit. Came home with a hoya ", date: "6 months ago" },
-    { name: "Jaslene Campos", rating: 5, text: "I highly recommend garden geeks!!  When our installers arrived they were professional, and we knew exactly what to …  ", date: "2 years ago" },
-    { name: "Abby Cook", rating: 5, text: "Wonderful shop with an amazing range of plants and decor, loved looking around and will treasure my purchases, just wish I lived nearer so i could have bought more plants! ", date: "3 years ago" },
-    { name: "C R", rating: 5, text: "Lovely little store in Truro for everything for the indoor gardener or gardening related gifts. Indoor gardening kits, house plants and all sorts of gifts, this place is really worth a visit. ", date: "3 years ago" },
-    { name: "brandon noonan", rating: 5, text: "Amazing shop  and a true houseplant jungle and members of the Facebook group houseplants of Plymouth get 10% here ", date: "2 years ago" },
-    { name: "Alan Ash", rating: 5, text: "Great little garden shop staff very helpful and the shop is amazing to look around fully recommended for a visit ", date: "3 years ago" },
-    { name: "karl juxon", rating: 5, text: "Absolutely beautiful shop very nice with great plants 🪴 😀 … ", date: "2 years ago" },
+    { name: "Lisa Potts", rating: 5, text: "Visited today, made a special trip to go there whilst on holiday. A beautiful shop full of planty treasures. Well worth a visit. Came home with a hoya", date: "6 months ago" },
+    { name: "flosmyboss", rating: 5, text: "I loved this shop whilst u was on holiday. Usually have the plants or over priced. Very pleased came out with lots of new pretty things for me Well worth it for any plant lover", date: "a year ago" },
+    { name: "Meg C", rating: 4, text: "Great selection of houseplants - have bought two succulents from here which have done well. I have however avoided some of their tropical plants - whenever I look at them there are pests very clearly visible which I don’t want to bring home. I would carefully check all plants before purchase (which applies to all stores generally).", date: "a year ago", badge: "Local Guide" },
+    { name: "Leanne Rossin", rating: 5, text: "This small independent shop is my idea of heaven! So many beautiful plants, pots, accessories and gift ideas for plant lovers! If you are a plant lover, you need to visit here! They also sell gift vouchers, so if you are looking for the perfect gift for a plant lover, they can choose their own! Such a stunning shop!", date: "a year ago", badge: "Local Guide" },
+    { name: "brandon noonan", rating: 5, text: "Amazing shop  and a true houseplant jungle and members of the Facebook group houseplants of Plymouth get 10% here", date: "2 years ago", badge: "Local Guide" },
+    { name: "Jaslene Campos", rating: 5, text: "I highly recommend garden geeks!!  When our installers arrived they were professional, and we knew exactly what to expect. We couldn't believe how fast they had it installed and got the job done. Happy with my pool!!!", date: "2 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
